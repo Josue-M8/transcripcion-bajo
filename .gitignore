@@ -1,0 +1,6 @@
+# Solo se versiona el código: los audios y transcripciones son de canciones de terceros
+*
+!.gitignore
+!README.md
+!scripts/
+!scripts/*.py
